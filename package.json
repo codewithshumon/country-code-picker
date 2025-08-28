@@ -1,0 +1,65 @@
+{
+  "name": "@codeshumon/country-code-picker",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript library for country code selection with flags. Includes customizable components for country code picker with flags and standalone country flag display.",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "browser": "./dist/esm/index.js",
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "build:cjs": "tsc -p tsconfig.cjs.json",
+    "build": "npm run clean && npm run build:esm && npm run build:cjs",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codewithshumon/country-code-picker.git"
+  },
+  "keywords": [
+    "country-code",
+    "country-picker",
+    "flag-picker",
+    "international-telephone-input",
+    "country-selector",
+    "phone-number-input",
+    "country-flags",
+    "react-country-code",
+    "vue-country-code",
+    "angular-country-code",
+    "typescript-country-picker",
+    "country-code-selector",
+    "dial-code",
+    "country-dropdown",
+    "flag-component",
+    "internationalization",
+    "i18n-phone",
+    "phone-validation"
+  ],
+  "author": "codeshumon",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "browser": "./dist/esm/index.js",
+      "types": "./dist/esm/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "bugs": {
+    "url": "https://github.com/codewithshumon/country-code-picker/issues"
+  },
+  "homepage": "https://github.com/codewithshumon/country-code-picker#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.1.12",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "react": "^19.1.1"
+  }
+}
